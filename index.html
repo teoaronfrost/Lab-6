@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="uk" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Caloria Friend — Твій особистий помічник</title>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700;900&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- НАВІГАЦІЯ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <span class="logo-icon">🍎</span>
+        <span>Caloria Friend</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">Про нас</a></li>
+        <li><a href="#features" class="nav-link">Функції</a></li>
+        <li><a href="#calculator" class="nav-link" data-uk="Калькулятор" data-en="Calculator">Калькулятор</a></li>
+        <li><a href="#community" class="nav-link">Спільнота</a></li>
+        <li><a href="#contact" class="nav-link">Контакти</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <!-- Перемикач мови -->
+        <div class="lang-switcher">
+          <button class="lang-btn active" id="btnUK" onclick="setLang('uk')">УК</button>
+          <button class="lang-btn" id="btnEN" onclick="setLang('en')">EN</button>
+        </div>
+        <!-- Перемикач теми -->
+        <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()" title="Змінити тему">
+          <span class="theme-icon">🌙</span>
+        </button>
+        <a href="#download" class="btn-nav" data-uk="Спробувати" data-en="Try Now">Спробувати</a>
+      </div>
+
+      <button class="burger" id="burger" onclick="toggleMenu()" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="container">
+      <div class="hero-content animate-up">
+        <div class="hero-badge" data-uk="🌿 50 000+ щасливих користувачів" data-en="🌿 50,000+ Happy Users">
+          🌿 50 000+ щасливих користувачів
+        </div>
+        <h1 class="hero-title">
+          <span data-uk="Твій особистий" data-en="Your personal">Твій особистий</span><br/>
+          <span class="gradient-text" data-uk="помічник для здоров'я" data-en="health assistant">помічник для здоров'я</span>
+        </h1>
+        <p class="hero-subtitle" data-uk="Контролюй калорії, відстежуй харчування та досягай своїх цілей з допомогою штучного інтелекту" data-en="Track calories, monitor nutrition and reach your goals with AI assistance">
+          Контролюй калорії, відстежуй харчування та досягай своїх цілей з допомогою штучного інтелекту
+        </p>
+        <div class="hero-buttons">
+          <a href="#download" class="btn-primary" data-uk="Розпочати безкоштовно" data-en="Start for Free">Розпочати безкоштовно</a>
+          <a href="#features" class="btn-secondary" data-uk="Дізнатись більше" data-en="Learn More">Дізнатись більше</a>
+        </div>
+      </div>
+      <div class="hero-image animate-right">
+        <div class="hero-card">
+          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500&q=80" alt="Здорова їжа" class="hero-img"/>
+          <div class="hero-stat">
+            <span class="stat-icon">❤️</span>
+            <div>
+              <strong>50K+</strong>
+              <small data-uk="Щасливих користувачів" data-en="Happy Users">Щасливих користувачів</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ПРО НАС -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-tag" data-uk="Чому ми?" data-en="Why us?">Чому ми?</div>
+      <h2 class="section-title" data-uk="Чому Caloria Friend?" data-en="Why Caloria Friend?">Чому Caloria Friend?</h2>
+      <div class="why-list">
+        <div class="why-item reveal">
+          <div class="why-icon">⚡</div>
+          <div>
+            <h3 data-uk="Блискавичне розпізнавання їжі" data-en="Lightning fast food recognition">Блискавичне розпізнавання їжі</h3>
+            <p data-uk="Наш ШІ розпізнає будь-яку страву за лічені секунди" data-en="Our AI recognizes any dish in seconds">Наш ШІ розпізнає будь-яку страву за лічені секунди</p>
+          </div>
+        </div>
+        <div class="why-item reveal">
+          <div class="why-icon">✨</div>
+          <div>
+            <h3 data-uk="Інтуїтивний та красивий інтерфейс" data-en="Intuitive and beautiful interface">Інтуїтивний та красивий інтерфейс</h3>
+            <p data-uk="Простий у використанні навіть для новачків" data-en="Easy to use even for beginners">Простий у використанні навіть для новачків</p>
+          </div>
+        </div>
+        <div class="why-item reveal">
+          <div class="why-icon">🚀</div>
+          <div>
+            <h3 data-uk="Сучасні технології ШІ" data-en="Modern AI-powered technology">Сучасні технології ШІ</h3>
+            <p data-uk="Персоналізовані рекомендації на основі твоїх даних" data-en="Personalized recommendations based on your data">Персоналізовані рекомендації на основі твоїх даних</p>
+          </div>
+        </div>
+      </div>
+      <div class="about-photos">
+        <div class="photo-card reveal photo-hover">
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&q=80" alt="Активний спосіб життя"/>
+          <div class="photo-overlay"><span data-uk="Активне життя" data-en="Active Life">Активне життя</span></div>
+        </div>
+        <div class="photo-card reveal photo-hover">
+          <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=400&q=80" alt="Здорова їжа"/>
+          <div class="photo-overlay"><span data-uk="Здорове харчування" data-en="Healthy Eating">Здорове харчування</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ФУНКЦІЇ -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-tag" data-uk="Можливості" data-en="Features">Можливості</div>
+      <h2 class="section-title" data-uk="Все що тобі потрібно" data-en="Everything you need">Все що тобі потрібно</h2>
+      <div class="features-grid">
+        <div class="feature-card reveal">
+          <div class="feature-icon">📷</div>
+          <h3 data-uk="Розумна Камера" data-en="Smart Camera">Розумна Камера</h3>
+          <p data-uk="Миттєво розпізнає їжу та підраховує калорії за допомогою ШІ" data-en="Instantly recognize food and calculate calories using AI">Миттєво розпізнає їжу та підраховує калорії за допомогою ШІ</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">🥗</div>
+          <h3 data-uk="Персональні Дієти" data-en="Personal Diets">Персональні Дієти</h3>
+          <p data-uk="Індивідуальні плани харчування з урахуванням твоїх цілей" data-en="Custom meal plans tailored to your goals">Індивідуальні плани харчування з урахуванням твоїх цілей</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">📊</div>
+          <h3 data-uk="Відстеження прогресу" data-en="Progress Tracking">Відстеження прогресу</h3>
+          <p data-uk="Детальна аналітика твого харчування та активності" data-en="Detailed analytics of your nutrition and activity">Детальна аналітика твого харчування та активності</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">🔔</div>
+          <h3 data-uk="Розумні нагадування" data-en="Smart Reminders">Розумні нагадування</h3>
+          <p data-uk="Нагадування про прийом їжі та водний баланс" data-en="Meal time and hydration reminders">Нагадування про прийом їжі та водний баланс</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">🌍</div>
+          <h3 data-uk="База з 2М+ продуктів" data-en="2M+ Products Database">База з 2М+ продуктів</h3>
+          <p data-uk="Величезна база даних продуктів з усього світу" data-en="Huge database of products from around the world">Величезна база даних продуктів з усього світу</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">💬</div>
+          <h3 data-uk="ШІ Консультант" data-en="AI Consultant">ШІ Консультант</h3>
+          <p data-uk="Отримай персоналізовані поради від нашого ШІ-дієтолога" data-en="Get personalized advice from our AI dietitian">Отримай персоналізовані поради від нашого ШІ-дієтолога</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- КАЛЬКУЛЯТОР КАЛОРІЙ -->
+  <section class="calculator" id="calculator">
+    <div class="container">
+      <div class="section-tag" data-uk="Інтерактивно" data-en="Interactive">Інтерактивно</div>
+      <h2 class="section-title" data-uk="Калькулятор калорій" data-en="Calorie Calculator">Калькулятор калорій</h2>
+      <div class="calc-layout">
+        <!-- Ліва панель: налаштування -->
+        <div class="calc-panel reveal">
+          <h3 class="calc-panel-title" data-uk="Ваші параметри" data-en="Your Parameters">Ваші параметри</h3>
+          <div class="calc-field">
+            <label data-uk="Вік (років)" data-en="Age (years)">Вік (років)</label>
+            <input type="number" id="calcAge" min="10" max="100" value="25" placeholder="25"/>
+          </div>
+          <div class="calc-field">
+            <label data-uk="Стать" data-en="Gender">Стать</label>
+            <div class="calc-radio-group">
+              <label class="radio-btn active" id="radioMale">
+                <input type="radio" name="gender" value="male" checked hidden/>
+                <span data-uk="♂ Чоловік" data-en="♂ Male">♂ Чоловік</span>
+              </label>
+              <label class="radio-btn" id="radioFemale">
+                <input type="radio" name="gender" value="female" hidden/>
+                <span data-uk="♀ Жінка" data-en="♀ Female">♀ Жінка</span>
+              </label>
+            </div>
+          </div>
+          <div class="calc-field">
+            <label data-uk="Зріст (см)" data-en="Height (cm)">Зріст (см)</label>
+            <input type="number" id="calcHeight" min="100" max="250" value="170" placeholder="170"/>
+          </div>
+          <div class="calc-field">
+            <label data-uk="Вага (кг)" data-en="Weight (kg)">Вага (кг)</label>
+            <input type="number" id="calcWeight" min="30" max="300" value="70" placeholder="70"/>
+          </div>
+          <div class="calc-field">
+            <label data-uk="Рівень активності" data-en="Activity Level">Рівень активності</label>
+            <select id="calcActivity">
+              <option value="1.2" data-uk="Сидячий спосіб життя" data-en="Sedentary">Сидячий спосіб життя</option>
+              <option value="1.375" data-uk="Легка активність (1-3 рази/тиж)" data-en="Light activity (1-3x/week)">Легка активність (1-3 рази/тиж)</option>
+              <option value="1.55" selected data-uk="Помірна активність (3-5 разів/тиж)" data-en="Moderate (3-5x/week)">Помірна активність (3-5 разів/тиж)</option>
+              <option value="1.725" data-uk="Висока активність (6-7 разів/тиж)" data-en="High activity (6-7x/week)">Висока активність (6-7 разів/тиж)</option>
+              <option value="1.9" data-uk="Дуже висока активність" data-en="Very high activity">Дуже висока активність</option>
+            </select>
+          </div>
+          <div class="calc-field">
+            <label data-uk="Мета" data-en="Goal">Мета</label>
+            <select id="calcGoal">
+              <option value="lose" data-uk="🔥 Схуднути (-500 ккал)" data-en="🔥 Lose weight (-500 cal)">🔥 Схуднути (-500 ккал)</option>
+              <option value="maintain" selected data-uk="⚖️ Підтримати вагу" data-en="⚖️ Maintain weight">⚖️ Підтримати вагу</option>
+              <option value="gain" data-uk="💪 Набрати масу (+500 ккал)" data-en="💪 Gain muscle (+500 cal)">💪 Набрати масу (+500 ккал)</option>
+            </select>
+          </div>
+          <button class="btn-calc" onclick="calculateCalories()" data-uk="Розрахувати" data-en="Calculate">Розрахувати</button>
+        </div>
+
+        <!-- Права панель: результат -->
+        <div class="calc-result reveal" id="calcResult">
+          <div class="result-ring-wrap">
+            <svg class="result-ring" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="100" cy="100" r="80" fill="none" stroke="var(--border)" stroke-width="14"/>
+              <circle id="ringProgress" cx="100" cy="100" r="80" fill="none" stroke="url(#ringGrad)" stroke-width="14"
+                stroke-linecap="round" stroke-dasharray="502" stroke-dashoffset="502"
+                style="transition: stroke-dashoffset 1s ease; transform: rotate(-90deg); transform-origin: center;"/>
+              <defs>
+                <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#2d8a3e"/>
+                  <stop offset="100%" stop-color="#81c784"/>
+                </linearGradient>
+              </defs>
+              <text x="100" y="90" text-anchor="middle" font-family="Unbounded,sans-serif" font-size="28" font-weight="900" fill="var(--text)" id="ringCalText">—</text>
+              <text x="100" y="115" text-anchor="middle" font-family="Nunito,sans-serif" font-size="13" fill="var(--text3)" id="ringCalLabel">ккал/день</text>
+            </svg>
+          </div>
+          <div class="result-macros" id="resultMacros">
+            <div class="macro-pill">
+              <span class="macro-dot" style="background:#ef5350"></span>
+              <span class="macro-name" data-uk="Білки" data-en="Protein">Білки</span>
+              <strong id="macroProtein">—</strong>
+            </div>
+            <div class="macro-pill">
+              <span class="macro-dot" style="background:#ff9800"></span>
+              <span class="macro-name" data-uk="Жири" data-en="Fats">Жири</span>
+              <strong id="macroFat">—</strong>
+            </div>
+            <div class="macro-pill">
+              <span class="macro-dot" style="background:#42a5f5"></span>
+              <span class="macro-name" data-uk="Вуглеводи" data-en="Carbs">Вуглеводи</span>
+              <strong id="macroCarbs">—</strong>
+            </div>
+          </div>
+          <div class="result-bmi" id="resultBmi"></div>
+          <p class="result-hint" data-uk="Натисніть «Розрахувати» щоб побачити результат" data-en="Press 'Calculate' to see your result" id="resultHint">
+            Натисніть «Розрахувати» щоб побачити результат
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ЩОДЕННИК ЇЖІ -->
+  <section class="diary" id="diary">
+    <div class="container">
+      <div class="section-tag" data-uk="Щоденник" data-en="Food Diary">Щоденник</div>
+      <h2 class="section-title" data-uk="Щоденник харчування" data-en="Nutrition Diary">Щоденник харчування</h2>
+      <div class="diary-layout">
+        <!-- Ввід їжі -->
+        <div class="diary-add reveal">
+          <h3 data-uk="Додати прийом їжі" data-en="Add a Meal">Додати прийом їжі</h3>
+          <div class="diary-form">
+            <div class="diary-field-row">
+              <div class="diary-field">
+                <label data-uk="Назва продукту" data-en="Food name">Назва продукту</label>
+                <input type="text" id="foodName" placeholder="Наприклад: Гречка" list="foodSuggestList"/>
+                <datalist id="foodSuggestList">
+                  <option value="Гречка варена">
+                  <option value="Куряча грудка варена">
+                  <option value="Рис варений">
+                  <option value="Овочевий салат">
+                  <option value="Яйця варені">
+                  <option value="Вівсяна каша">
+                  <option value="Лосось запечений">
+                  <option value="Хліб цільнозерновий">
+                  <option value="Банан">
+                  <option value="Яблуко">
+                  <option value="Кефір 1%">
+                  <option value="Сир кисломолочний 5%">
+                </datalist>
+              </div>
+              <div class="diary-field diary-field-sm">
+                <label data-uk="Кількість (г)" data-en="Amount (g)">Кількість (г)</label>
+                <input type="number" id="foodAmount" min="1" max="2000" value="100" placeholder="100"/>
+              </div>
+            </div>
+            <div class="diary-field-row">
+              <div class="diary-field diary-field-sm">
+                <label data-uk="Ккал на 100г" data-en="kcal per 100g">Ккал на 100г</label>
+                <input type="number" id="foodCalPer100" min="1" max="900" placeholder="150"/>
+              </div>
+              <div class="diary-field">
+                <label data-uk="Прийом їжі" data-en="Meal type">Прийом їжі</label>
+                <select id="foodMealType">
+                  <option value="breakfast" data-uk="🌅 Сніданок" data-en="🌅 Breakfast">🌅 Сніданок</option>
+                  <option value="lunch" data-uk="☀️ Обід" data-en="☀️ Lunch">☀️ Обід</option>
+                  <option value="dinner" data-uk="🌙 Вечеря" data-en="🌙 Dinner">🌙 Вечеря</option>
+                  <option value="snack" data-uk="🍎 Перекус" data-en="🍎 Snack">🍎 Перекус</option>
+                </select>
+              </div>
+            </div>
+            <button class="btn-add-food" onclick="addFoodEntry()" data-uk="+ Додати до щоденника" data-en="+ Add to diary">+ Додати до щоденника</button>
+          </div>
+        </div>
+
+        <!-- Список записів -->
+        <div class="diary-log reveal">
+          <div class="diary-log-header">
+            <h3 data-uk="Сьогоднішній раціон" data-en="Today's nutrition">Сьогоднішній раціон</h3>
+            <button class="btn-clear-log" onclick="clearDiary()" data-uk="Очистити" data-en="Clear">Очистити</button>
+          </div>
+          <div class="diary-entries" id="diaryEntries">
+            <div class="diary-empty" id="diaryEmpty">
+              <span>🍽️</span>
+              <p data-uk="Тут з'являться ваші записи про їжу" data-en="Your food entries will appear here">Тут з'являться ваші записи про їжу</p>
+            </div>
+          </div>
+          <div class="diary-totals" id="diaryTotals">
+            <div class="total-bar">
+              <div class="total-bar-fill" id="totalBarFill" style="width:0%"></div>
+            </div>
+            <div class="totals-row">
+              <span data-uk="Разом:" data-en="Total:">Разом:</span>
+              <strong id="totalCals">0 ккал</strong>
+              <span class="total-goal" id="totalGoalText"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- СПІЛЬНОТА -->
+  <section class="community" id="community">
+    <div class="container">
+      <div class="section-tag" data-uk="Спільнота" data-en="Community">Спільнота</div>
+      <h2 class="section-title" data-uk="Приєднуйся до нашої спільноти" data-en="Join our community">Приєднуйся до нашої спільноти</h2>
+      <p class="section-subtitle" data-uk="Діліться рецептами та відкривайте нові здорові страви від користувачів з усього світу" data-en="Share recipes and discover new healthy dishes from users around the world">
+        Діліться рецептами та відкривайте нові здорові страви від користувачів з усього світу
+      </p>
+      <div class="recipes-grid">
+        <div class="recipe-card reveal photo-hover">
+          <div class="recipe-img-wrap">
+            <img src="https://images.unsplash.com/photo-1592417817098-8fd3d9eb14a5?w=400&q=80" alt="Середземноморська чаша"/>
+            <span class="recipe-cal">420 ккал</span>
+          </div>
+          <div class="recipe-info">
+            <h4 data-uk="Середземноморська чаша" data-en="Mediterranean Bowl">Середземноморська чаша</h4>
+            <div class="recipe-author">
+              <span class="author-dot"></span>
+              <span>Maria K.</span>
+            </div>
+          </div>
+        </div>
+        <div class="recipe-card reveal photo-hover">
+          <div class="recipe-img-wrap">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400&q=80" alt="Зелений детокс"/>
+            <span class="recipe-cal">380 ккал</span>
+          </div>
+          <div class="recipe-info">
+            <h4 data-uk="Зелений детокс" data-en="Green Detox">Зелений детокс</h4>
+            <div class="recipe-author">
+              <span class="author-dot"></span>
+              <span>Anna S.</span>
+            </div>
+          </div>
+        </div>
+        <div class="recipe-card reveal photo-hover">
+          <div class="recipe-img-wrap">
+            <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=400&q=80" alt="Зелена енергія"/>
+            <span class="recipe-cal">290 ккал</span>
+          </div>
+          <div class="recipe-info">
+            <h4 data-uk="Зелена енергія" data-en="Green Energy">Зелена енергія</h4>
+            <div class="recipe-author">
+              <span class="author-dot"></span>
+              <span>Sofia R.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="community-stat reveal">
+        <span class="stat-people">👥</span>
+        <p data-uk="50 000+ активних учасників діляться рецептами щодня" data-en="50,000+ active members sharing recipes daily">
+          50 000+ активних учасників діляться рецептами щодня
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" id="download">
+    <div class="container">
+      <div class="cta-content reveal">
+        <h2 data-uk="Розпочни своє здорове подорожування сьогодні" data-en="Start your healthy journey today">
+          Розпочни своє здорове<br/>подорожування сьогодні
+        </h2>
+        <button class="btn-download" onclick="handleDownload()" data-uk="Завантажити додаток" data-en="Download the App">
+          Завантажити додаток
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- КОНТАКТИ / FOOTER -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo">
+            <span class="logo-icon">🍎</span>
+            <span>Caloria Friend</span>
+          </div>
+          <p data-uk="Твій особистий помічник для здорового способу життя та контролю калорій" data-en="Your personal assistant for healthy living and calorie control">
+            Твій особистий помічник для здорового способу життя та контролю калорій
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4 data-uk="Навігація" data-en="Navigation">Навігація</h4>
+          <ul>
+            <li><a href="#about" data-uk="Про нас" data-en="About">Про нас</a></li>
+            <li><a href="#features" data-uk="Функції" data-en="Features">Функції</a></li>
+            <li><a href="#community" data-uk="Спільнота" data-en="Community">Спільнота</a></li>
+            <li><a href="#contact" data-uk="Контакти" data-en="Contact">Контакти</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-uk="Зв'яжіться з нами" data-en="Contact us">Зв'яжіться з нами</h4>
+          <ul>
+            <li>support@caloriafriend.com</li>
+            <li>+380 (XX) XXX-XX-XX</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-uk="Слідкуйте за нами" data-en="Follow us">Слідкуйте за нами</h4>
+          <div class="social-links">
+            <a href="#" class="social-link" title="Instagram">📷</a>
+            <a href="#" class="social-link" title="Facebook">📘</a>
+            <a href="#" class="social-link" title="TikTok">🎵</a>
+            <a href="#" class="social-link" title="YouTube">▶️</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p data-uk="© 2025 Caloria Friend. Всі права захищені." data-en="© 2025 Caloria Friend. All rights reserved.">
+          © 2025 Caloria Friend. Всі права захищені.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Кнопка вгору -->
+  <button class="scroll-top" id="scrollTop" onclick="scrollToTop()" title="Вгору">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
